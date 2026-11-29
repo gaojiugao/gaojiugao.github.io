@@ -51,9 +51,19 @@ window.VLOG_SITE = {
     }
   ],
   "meta": {
-    "lastSynced": "2026-11-28"
+    "lastSynced": "2026-11-30"
   },
   "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=czYhLuC6YYQ",
+      "title": "上海靜安嘉里中心 戲夢冬日｜聖誕馬戲城堡",
+      "subtitle": "Jing'an Kerry Centre Winter Circus Christmas",
+      "duration": "",
+      "date": "2026-11-30",
+      "category": "events",
+      "location": "SHANGHAI · VLOG",
+      "featured": true
+    },
     {
       "url": "https://www.youtube.com/watch?v=WfrA6acgfeI",
       "title": "《覺醒者戰爭》第一章：新京都之夜",
@@ -61,8 +71,7 @@ window.VLOG_SITE = {
       "duration": "",
       "date": "2026-11-28",
       "category": "citywalk",
-      "location": "YOUTUBE · VLOG",
-      "featured": true
+      "location": "YOUTUBE · VLOG"
     },
     {
       "url": "https://www.youtube.com/watch?v=JBhpOvhoEsw",
