@@ -51,9 +51,19 @@ window.VLOG_SITE = {
     }
   ],
   "meta": {
-    "lastSynced": "2026-12-02"
+    "lastSynced": "2026-12-05"
   },
   "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=JtlFBeKv3-Y",
+      "title": "上海靜安嘉里中心 戲夢冬日｜聖誕馬戲城堡",
+      "subtitle": "Jing'an Kerry Centre Winter Circus Christmas  (Music Remix)",
+      "duration": "",
+      "date": "2026-12-04",
+      "category": "events",
+      "location": "SHANGHAI · VLOG",
+      "featured": true
+    },
     {
       "url": "https://www.youtube.com/watch?v=3UKIuzK6MJo",
       "title": "《覺醒者戰爭》第二章：玻璃尖塔",
@@ -61,8 +71,7 @@ window.VLOG_SITE = {
       "duration": "",
       "date": "2026-12-01",
       "category": "citywalk",
-      "location": "YOUTUBE · VLOG",
-      "featured": true
+      "location": "YOUTUBE · VLOG"
     },
     {
       "url": "https://www.youtube.com/watch?v=czYhLuC6YYQ",
