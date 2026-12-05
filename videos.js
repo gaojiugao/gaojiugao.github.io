@@ -55,20 +55,29 @@ window.VLOG_SITE = {
   },
   "videos": [
     {
+      "url": "https://www.youtube.com/watch?v=7bCa5TaQEPc",
+      "title": "上海青浦和浦東山姆會員店 Sam's Club stores in Qingpu and Pudong, Shanghai （Remix 浦東和浦東東店)",
+      "subtitle": "",
+      "duration": "17:49",
+      "date": "2026-12-05",
+      "category": "citywalk",
+      "location": "SHANGHAI · VLOG",
+      "featured": true
+    },
+    {
       "url": "https://www.youtube.com/watch?v=JtlFBeKv3-Y",
       "title": "上海靜安嘉里中心 戲夢冬日｜聖誕馬戲城堡",
       "subtitle": "Jing'an Kerry Centre Winter Circus Christmas  (Music Remix)",
-      "duration": "",
+      "duration": "9:01",
       "date": "2026-12-04",
       "category": "events",
-      "location": "SHANGHAI · VLOG",
-      "featured": true
+      "location": "SHANGHAI · VLOG"
     },
     {
       "url": "https://www.youtube.com/watch?v=3UKIuzK6MJo",
       "title": "《覺醒者戰爭》第二章：玻璃尖塔",
       "subtitle": "War of the Awakened CHAPTER 2:  The Glass Spire",
-      "duration": "",
+      "duration": "12:19",
       "date": "2026-12-01",
       "category": "citywalk",
       "location": "YOUTUBE · VLOG"
@@ -77,7 +86,7 @@ window.VLOG_SITE = {
       "url": "https://www.youtube.com/watch?v=czYhLuC6YYQ",
       "title": "上海靜安嘉里中心 戲夢冬日｜聖誕馬戲城堡",
       "subtitle": "Jing'an Kerry Centre Winter Circus Christmas",
-      "duration": "",
+      "duration": "9:01",
       "date": "2026-11-30",
       "category": "events",
       "location": "SHANGHAI · VLOG"
@@ -86,7 +95,7 @@ window.VLOG_SITE = {
       "url": "https://www.youtube.com/watch?v=WfrA6acgfeI",
       "title": "《覺醒者戰爭》第一章：新京都之夜",
       "subtitle": "War of the Awakened CHAPTER 1:  Night of NEO-KYOTO",
-      "duration": "",
+      "duration": "10:31",
       "date": "2026-11-28",
       "category": "citywalk",
       "location": "YOUTUBE · VLOG"
@@ -95,7 +104,7 @@ window.VLOG_SITE = {
       "url": "https://www.youtube.com/watch?v=JBhpOvhoEsw",
       "title": "上海浦東巴黎春天",
       "subtitle": "Shanghai Pudong Paris Spring",
-      "duration": "",
+      "duration": "6:41",
       "date": "2026-11-26",
       "category": "citywalk",
       "location": "SHANGHAI · VLOG"
@@ -104,7 +113,7 @@ window.VLOG_SITE = {
       "url": "https://www.youtube.com/watch?v=WHuEhj1ceTY",
       "title": "上海青浦和浦東山姆會員店",
       "subtitle": "Sam's Club stores in Qingpu and Pudong, Shanghai",
-      "duration": "",
+      "duration": "11:48",
       "date": "2026-11-25",
       "category": "citywalk",
       "location": "SHANGHAI · VLOG"
@@ -113,7 +122,7 @@ window.VLOG_SITE = {
       "url": "https://www.youtube.com/watch?v=hUABmIXFU4Q",
       "title": "上海青浦郊區淀山湖蔡浜村",
       "subtitle": "Caibang Village, Dianshan Lake, Qingpu Suburbs, Shanghai",
-      "duration": "",
+      "duration": "10:12",
       "date": "2026-11-25",
       "category": "citywalk",
       "location": "SHANGHAI · VLOG"
