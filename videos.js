@@ -51,9 +51,19 @@ window.VLOG_SITE = {
     }
   ],
   "meta": {
-    "lastSynced": "2026-12-05"
+    "lastSynced": "2026-12-22"
   },
   "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=76Ksp9K1Ido",
+      "title": "紅絲絨與停擺的時鐘",
+      "subtitle": "Red Velvet and the Stopped Clock",
+      "duration": "",
+      "date": "2026-12-22",
+      "category": "citywalk",
+      "location": "YOUTUBE · VLOG",
+      "featured": true
+    },
     {
       "url": "https://www.youtube.com/watch?v=7bCa5TaQEPc",
       "title": "上海青浦和浦東山姆會員店 Sam's Club stores in Qingpu and Pudong, Shanghai （Remix 浦東和浦東東店)",
@@ -61,8 +71,7 @@ window.VLOG_SITE = {
       "duration": "17:49",
       "date": "2026-12-05",
       "category": "citywalk",
-      "location": "SHANGHAI · VLOG",
-      "featured": true
+      "location": "SHANGHAI · VLOG"
     },
     {
       "url": "https://www.youtube.com/watch?v=JtlFBeKv3-Y",
