@@ -51,9 +51,28 @@ window.VLOG_SITE = {
     }
   ],
   "meta": {
-    "lastSynced": "2026-12-22"
+    "lastSynced": "2026-12-24"
   },
   "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=PXN6qUXH8L8",
+      "title": "serenity (MV)",
+      "subtitle": "",
+      "duration": "",
+      "date": "2026-12-24",
+      "category": "citywalk",
+      "location": "YOUTUBE · VLOG",
+      "featured": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ueS-rx7lfMQ",
+      "title": "Cold Moon （MV）",
+      "subtitle": "",
+      "duration": "",
+      "date": "2026-12-24",
+      "category": "citywalk",
+      "location": "YOUTUBE · VLOG"
+    },
     {
       "url": "https://www.youtube.com/watch?v=76Ksp9K1Ido",
       "title": "紅絲絨與停擺的時鐘",
@@ -61,8 +80,7 @@ window.VLOG_SITE = {
       "duration": "",
       "date": "2026-12-22",
       "category": "citywalk",
-      "location": "YOUTUBE · VLOG",
-      "featured": true
+      "location": "YOUTUBE · VLOG"
     },
     {
       "url": "https://www.youtube.com/watch?v=7bCa5TaQEPc",
