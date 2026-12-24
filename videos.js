@@ -51,9 +51,19 @@ window.VLOG_SITE = {
     }
   ],
   "meta": {
-    "lastSynced": "2026-12-24"
+    "lastSynced": "2026-12-25"
   },
   "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=j3JmtNhZ6qY",
+      "title": "早期電影如何形塑現代視覺法則",
+      "subtitle": "",
+      "duration": "",
+      "date": "2026-12-25",
+      "category": "citywalk",
+      "location": "YOUTUBE · VLOG",
+      "featured": true
+    },
     {
       "url": "https://www.youtube.com/watch?v=PXN6qUXH8L8",
       "title": "serenity (MV)",
@@ -61,8 +71,7 @@ window.VLOG_SITE = {
       "duration": "",
       "date": "2026-12-24",
       "category": "citywalk",
-      "location": "YOUTUBE · VLOG",
-      "featured": true
+      "location": "YOUTUBE · VLOG"
     },
     {
       "url": "https://www.youtube.com/watch?v=ueS-rx7lfMQ",
