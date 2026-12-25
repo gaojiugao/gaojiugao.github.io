@@ -58,7 +58,7 @@ window.VLOG_SITE = {
       "url": "https://www.youtube.com/watch?v=j3JmtNhZ6qY",
       "title": "早期電影如何形塑現代視覺法則",
       "subtitle": "",
-      "duration": "",
+      "duration": "1:18",
       "date": "2026-12-25",
       "category": "citywalk",
       "location": "YOUTUBE · VLOG",
@@ -68,7 +68,7 @@ window.VLOG_SITE = {
       "url": "https://www.youtube.com/watch?v=PXN6qUXH8L8",
       "title": "serenity (MV)",
       "subtitle": "",
-      "duration": "",
+      "duration": "0:16",
       "date": "2026-12-24",
       "category": "citywalk",
       "location": "YOUTUBE · VLOG"
@@ -77,7 +77,7 @@ window.VLOG_SITE = {
       "url": "https://www.youtube.com/watch?v=ueS-rx7lfMQ",
       "title": "Cold Moon （MV）",
       "subtitle": "",
-      "duration": "",
+      "duration": "0:16",
       "date": "2026-12-24",
       "category": "citywalk",
       "location": "YOUTUBE · VLOG"
