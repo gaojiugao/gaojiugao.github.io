@@ -51,9 +51,19 @@ window.VLOG_SITE = {
     }
   ],
   "meta": {
-    "lastSynced": "2026-12-30"
+    "lastSynced": "2027-01-01"
   },
   "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=AmGruTRb89s",
+      "title": "《覺醒者戰爭》第一章：新京都之夜 | War of the Awakened CHAPTER 1:  Night of NEO-KYOTO (4K Version)",
+      "subtitle": "",
+      "duration": "",
+      "date": "2027-01-01",
+      "category": "citywalk",
+      "location": "YOUTUBE · VLOG",
+      "featured": true
+    },
     {
       "url": "https://www.youtube.com/watch?v=fcrWa_8CSYs",
       "title": "《覺醒者戰爭》第一章：新京都之夜",
@@ -61,8 +71,7 @@ window.VLOG_SITE = {
       "duration": "",
       "date": "2026-12-30",
       "category": "citywalk",
-      "location": "YOUTUBE · VLOG",
-      "featured": true
+      "location": "YOUTUBE · VLOG"
     },
     {
       "url": "https://www.youtube.com/watch?v=j3JmtNhZ6qY",
